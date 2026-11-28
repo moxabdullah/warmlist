@@ -10,6 +10,8 @@ Warmlist turns your LinkedIn data export into a calm, fast CRM:
 
 There is no app to download from a stranger and no account to create. Your own Claude builds it from the instructions in this repo, then you install it as an app on your computer.
 
+**For Claude:** the complete build spec is one plain-text file, [BUILD.md](https://raw.githubusercontent.com/moxabdullah/warmlist/main/BUILD.md). It covers the product, the design system, how the LinkedIn export is read and scored, and the privacy rules.
+
 ![Warmlist inbox](screenshots/inbox-light.png)
 
 ## Get your own in 4 steps
